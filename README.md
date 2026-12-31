@@ -1,5 +1,9 @@
 # mud-broker
 
+> **Production Context:** Built as part of a 21-month stateful multi-agent systems lab sustaining 84 to 88 live 24/7 agents with zero upstream TCP drops during live binary upgrades.
+>
+> Read the full architecture schematic, 3-layer C/TCP root-cause write-up, and observability audit: [Autonomous Bot Swarm & Agent-Ops Lab](https://zli0.pages.dev/projects/autonomous-bot-swarm-lab) | [Technical Systems Dossier](https://zli0.pages.dev/resume)
+
 `mud-broker` is a persistent, game-agnostic asynchronous Rust (`tokio`) TCP connection broker for MUD clients. It decouples long-lived upstream MUD TCP sessions from local client process lifecycles so clients can restart, upgrade, or hand off live sessions without dropping upstream server slots.
 
 ## Features
